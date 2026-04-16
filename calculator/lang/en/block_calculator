@@ -1,0 +1,4 @@
+<?php
+$string['pluginname'] = 'Calculadora Simple';
+$string['calculator:addinstance'] = 'Añadir un nuevo bloque de calculadora';
+$string['calculator:myaddinstance'] = 'Añadir un nuevo bloque de calculadora a mi pagina';
